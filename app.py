@@ -21,11 +21,11 @@ APPS = {
 ASSETS = {
     "latest_deb": "Linux-amd64.deb",
     "latest_rpm": "Linux-x86_64.rpm",
-    "latest_7z": "Linux.7z",
-    "latest_qt5_7z": "Linux-Qt5.7z",
+    "latest_linux_7z": "Linux.7z",
+    "latest_linux_qt5_7z": "Linux-Qt5.7z",
     "latest_setup_exe": "Win32-Setup.exe",
-    "latest_7z": "Win32.7z",
-    "latest_qt5_7z": "Win32-Qt5.7z",
+    "latest_win_7z": "Win32.7z",
+    "latest_win_qt5_7z": "Win32-Qt5.7z",
 }
 
 
